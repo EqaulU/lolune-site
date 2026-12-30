@@ -11,6 +11,7 @@ iPhone アプリ **lolune** の紹介サイト。GitHub Pages で配信してい
 | `index.html` | トップページ（LP） |
 | `privacy.html` | プライバシーポリシー |
 | `support.html` | サポート |
+| `tokushoho.html` | 特定商取引法に基づく表記（lolune+） |
 | `style.css` | 全ページ共通のスタイル |
 | `assets/logo-mark.png` | ロゴの絵。アプリ本体の `assets/brand/logo_mark.png` と同じもの |
 | `assets/logo-wordmark.png` | ロゴの文字。同じく `logo_wordmark.png` |
@@ -32,7 +33,9 @@ iPhone アプリ **lolune** の紹介サイト。GitHub Pages で配信してい
 `privacy.html` の本文は、アプリ本体のリポジトリの `PRIVACY_POLICY.md` が正本。
 実装を変えたらそちらを直し、このページへ反映する。二重管理にしない。
 
-問い合わせ先は `loluneapp@gmail.com`。プライバシーポリシーとサポートの両方で同じものを使う。
+`tokushoho.html` は、アプリの同じ名前の画面と同じ内容にする。lolune+ の値段を変えたら、ここの金額も直す。
+
+問い合わせ先は `loluneapp@gmail.com`。どのページでも同じものを使う。
 
 ## App Store
 
